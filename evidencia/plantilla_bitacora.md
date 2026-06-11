@@ -13,8 +13,8 @@ Proyecto revisado: Origen Bar de Autor
 
 | No. | Archivo afectado | Error encontrado | Diagnóstico técnico | Corrección aplicada | Evidencia / resultado |
 |---|---|---|---|---|---|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
+| 1 | html |nombre diferente   | se debe de poner el mimismo nombre  | se pone el mimos nombre  |  |
+| 2 | css | nombre en español  |  se debe de poner el nombre en ingles  | se pone el nombre en ingles  |  |
 | 3 |  |  |  |  |  |
 | 4 |  |  |  |  |  |
 | 5 |  |  |  |  |  |

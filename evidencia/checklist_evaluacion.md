@@ -1,9 +1,9 @@
 # Checklist de evaluación docente
 # Actividad 10: "Caza errores"
 
-Nombre del estudiante:
+Nombre del estudiante: melisa rendon ana ayala 
 
-Fecha:
+Fecha:10 de junio 2026
 
 ---
 
